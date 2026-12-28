@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Book, prepare and keep your medical appointments.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="MediSlot">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>MediSlot</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #f1f7fa; }
+    #start { position: fixed; inset: 0; display: grid; place-items: center; }
+    #start svg { width: 84px; }
+    #start .card { animation: seat .7s cubic-bezier(.2, .8, .2, 1) both; }
+    @keyframes seat { from { transform: translateY(12px); } }
+    @media (prefers-reduced-motion: reduce) { #start .card { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="start" role="status" aria-label="MediSlot is loading">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <g class="card"><rect x="8" y="4" width="24" height="28" rx="4" fill="#105b7b"/>
+      <rect x="13" y="9.5" width="14" height="3.5" rx="1.75" fill="#f5b57c"/></g>
+      <path d="M8 18h6.5a5.5 5.5 0 0 0 11 0H32a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#102f3e"/>
+    </svg>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

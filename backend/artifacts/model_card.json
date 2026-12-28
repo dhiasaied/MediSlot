@@ -1,0 +1,167 @@
+{
+  "version": "20261228-0628",
+  "algorithm": "logistic_regression",
+  "trained_at": "2026-12-28T06:28:14.490778+00:00",
+  "data": "synthetic",
+  "rows": {
+    "train": 19754,
+    "validation": 4233,
+    "test": 4234
+  },
+  "base_rate": 0.18156691825236526,
+  "bands": {
+    "medium": 0.15,
+    "high": 0.3
+  },
+  "test": {
+    "roc_auc": 0.7152661458505742,
+    "pr_auc": 0.35580134618481657,
+    "brier": 0.12191311297153373,
+    "log_loss": 0.39951862618331396,
+    "high_band_precision": 0.4212860310421286,
+    "high_band_recall": 0.27941176470588236
+  },
+  "candidates": [
+    {
+      "name": "baseline_rate",
+      "selected": false,
+      "roc_auc": 0.5,
+      "pr_auc": 0.172454523978266,
+      "brier": 0.1429560134489017,
+      "log_loss": 0.46056725377795543,
+      "high_band_precision": 0.0,
+      "high_band_recall": 0.0
+    },
+    {
+      "name": "logistic_regression",
+      "selected": true,
+      "roc_auc": 0.7039269667095522,
+      "pr_auc": 0.3423231284245432,
+      "brier": 0.13086302371904124,
+      "log_loss": 0.42109102661439707,
+      "high_band_precision": 0.39914163090128757,
+      "high_band_recall": 0.2547945205479452
+    },
+    {
+      "name": "gradient_boosting",
+      "selected": false,
+      "roc_auc": 0.7012386643151272,
+      "pr_auc": 0.32436809494756086,
+      "brier": 0.13192030264799243,
+      "log_loss": 0.42335660714362416,
+      "high_band_precision": 0.3825242718446602,
+      "high_band_recall": 0.26986301369863014
+    }
+  ],
+  "calibration": [
+    {
+      "predicted": 0.06658956053729247,
+      "observed": 0.062264150943396226
+    },
+    {
+      "predicted": 0.09339005456573517,
+      "observed": 0.07750472589792061
+    },
+    {
+      "predicted": 0.11388093561426015,
+      "observed": 0.06994328922495274
+    },
+    {
+      "predicted": 0.13654443167312866,
+      "observed": 0.11342155009451796
+    },
+    {
+      "predicted": 0.16170175345027776,
+      "observed": 0.11909262759924386
+    },
+    {
+      "predicted": 0.19529967725058509,
+      "observed": 0.1890359168241966
+    },
+    {
+      "predicted": 0.24652041101288194,
+      "observed": 0.2381852551984877
+    },
+    {
+      "predicted": 0.38009392553773236,
+      "observed": 0.41509433962264153
+    }
+  ],
+  "importance": [
+    {
+      "feature": "prior_no_show_rate",
+      "label": "Attendance history",
+      "value": 0.042837871740908695
+    },
+    {
+      "feature": "lead_days",
+      "label": "Time between booking and visit",
+      "value": 0.011494355650866747
+    },
+    {
+      "feature": "visit_type",
+      "label": "Type of visit",
+      "value": 0.004250686271030604
+    },
+    {
+      "feature": "age",
+      "label": "Age group",
+      "value": 0.0027526387977420824
+    },
+    {
+      "feature": "reschedules",
+      "label": "Times rescheduled",
+      "value": 0.0022142403950397155
+    },
+    {
+      "feature": "hour",
+      "label": "Time of day",
+      "value": 0.00191022552592858
+    },
+    {
+      "feature": "reminders_enabled",
+      "label": "Reminder setting",
+      "value": 0.001528244277236468
+    },
+    {
+      "feature": "distance_km",
+      "label": "Distance to the clinic",
+      "value": 0.0012153143639857672
+    },
+    {
+      "feature": "weekday",
+      "label": "Day of the week",
+      "value": 0.0008467903673189392
+    },
+    {
+      "feature": "days_since_last",
+      "label": "Time since the last visit",
+      "value": 0.0001925490116578138
+    },
+    {
+      "feature": "is_new",
+      "label": "New patient",
+      "value": 0.0
+    },
+    {
+      "feature": "prior_visits",
+      "label": "Number of past visits",
+      "value": -1.1384592678020944e-06
+    }
+  ],
+  "reference": {
+    "lead_days": 9.183800189437855,
+    "hour": 12.0,
+    "weekday": 2.0,
+    "age": 40.802990966235,
+    "distance_km": 5.5896530189647144,
+    "prior_visits": 2.0,
+    "prior_no_show_rate": 0.18000000000000002,
+    "days_since_last": 63.47651859305917,
+    "is_new": 0.0,
+    "reschedules": 0.0,
+    "reminders_enabled": 1.0,
+    "visit_type": "follow_up"
+  },
+  "mlflow_run_id": "73804b851ae549e5a996f793e24d2a19"
+}

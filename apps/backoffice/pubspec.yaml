@@ -1,0 +1,26 @@
+name: medislot_backoffice
+description: "MediSlot back-office for medical practices and clinics."
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  go_router: ^14.8.1
+  medislot_core:
+    path: ../../packages/medislot_core
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  http: ^1.2.2
+
+flutter:
+  uses-material-design: true
